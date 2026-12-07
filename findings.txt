@@ -1,0 +1,12 @@
+FINDINGS (synthetic data - self-study project)
+
+Entries tested: 6,080
+1. Benford first-digit test: MAD = 0.0120. By Nigrini's rule-of-thumb bands (0.006-0.012 acceptable, 0.012-0.015 marginal) this sits at the acceptable/marginal edge. Part of the deviation is the generator and the injected just-under-limit entries.
+2. Round-dollar entries ($500 multiples): 146 (2.4%). Review support for these.
+3. Entries within 5% below the $10,000 approval limit: 140 (2.3%). Possible splitting or limit avoidance.
+4. Entries posted outside 6am-8pm: 91; concentrated in USR07 (91 entries).
+5. Possible duplicates (same vendor and amount): 214 entries involved. Follow up on payment support.
+
+CONCLUSION
+Testing found anomalies worth follow-up in four areas. In a real engagement these would be investigated with
+supporting documents and management inquiry; an anomaly is a lead, not proof of error or fraud.
